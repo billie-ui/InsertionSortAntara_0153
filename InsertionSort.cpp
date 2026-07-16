@@ -70,3 +70,10 @@ void output() // prosedur output
         cout << "Data ke " << i + 1 << " : " << arr[i] << endl;
     }
 }
+
+int main()
+{
+    input();
+    insertionSort();
+    output();
+}
